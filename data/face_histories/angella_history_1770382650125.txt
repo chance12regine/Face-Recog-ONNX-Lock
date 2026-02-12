@@ -1,0 +1,46 @@
+================================================================================
+Face Locking Session History
+================================================================================
+Face Name: ANGELLA
+Session Start: 2026-02-06 14:57:30.125
+File: angella_history_1770382650125.txt
+================================================================================
+Format: [HH:MM:SS.mmm] ACTION_TYPE | description | confidence | value
+================================================================================
+
+[00:00:00.001] STATUS                | Target face selected: Angella
+[00:00:13.784] STATUS                | Lock ACQUIRED for Angella (confidence=0.900)
+[00:00:18.602] SMILE           | Smile/laugh detected (mouth height ratio: 1.29)    | conf=0.90 | val=1.2913
+[00:00:18.860] SMILE           | Smile/laugh detected (mouth height ratio: 1.29)    | conf=0.90 | val=1.2896
+[00:00:19.109] SMILE           | Smile/laugh detected (mouth height ratio: 1.19)    | conf=0.90 | val=1.1857
+[00:00:19.623] SMILE           | Smile/laugh detected (mouth height ratio: 1.15)    | conf=0.90 | val=1.1482
+[00:00:19.864] SMILE           | Smile/laugh detected (mouth height ratio: 1.16)    | conf=0.90 | val=1.1595
+[00:00:21.690] STATUS                | Lock RE-ACQUIRED for Angella
+[00:00:22.938] STATUS                | Lock RE-ACQUIRED for Angella
+[00:00:23.558] STATUS                | Lock RE-ACQUIRED for Angella
+[00:00:23.972] STATUS                | Lock RE-ACQUIRED for Angella
+[00:00:24.215] SMILE           | Smile/laugh detected (mouth height ratio: 6.64)    | conf=0.90 | val=6.6370
+[00:00:24.215] MOVE_RIGHT      | Head movement right (13.2px)                       | conf=0.66 | val=13.1649
+[00:00:34.961] STATUS                | Lock RE-ACQUIRED for Angella
+[00:00:36.461] STATUS                | Lock RE-ACQUIRED for Angella
+[00:00:36.683] MOVE_LEFT       | Head movement left (73.1px)                        | conf=0.95 | val=73.1241
+[00:00:36.910] SMILE           | Smile/laugh detected (mouth height ratio: 1.37)    | conf=0.90 | val=1.3683
+[00:00:36.910] MOVE_RIGHT      | Head movement right (9.9px)                        | conf=0.50 | val=9.9491
+[00:00:37.131] SMILE           | Smile/laugh detected (mouth height ratio: 1.14)    | conf=0.90 | val=1.1446
+[00:00:37.131] MOVE_RIGHT      | Head movement right (8.9px)                        | conf=0.45 | val=8.9223
+[00:00:37.953] STATUS                | Lock RE-ACQUIRED for Angella
+[00:00:38.177] MOVE_RIGHT      | Head movement right (11.6px)                       | conf=0.58 | val=11.6327
+[00:00:38.708] STATUS                | Lock RE-ACQUIRED for Angella
+[00:00:39.334] STATUS                | Lock RE-ACQUIRED for Angella
+[00:00:39.550] SMILE           | Smile/laugh detected (mouth height ratio: 3.69)    | conf=0.90 | val=3.6922
+[00:00:39.550] MOVE_RIGHT      | Head movement right (38.0px)                       | conf=0.95 | val=38.0003
+[00:00:40.018] MOVE_LEFT       | Head movement left (9.6px)                         | conf=0.48 | val=9.5911
+[00:00:41.159] SMILE           | Smile/laugh detected (mouth height ratio: 1.55)    | conf=0.90 | val=1.5541
+[00:00:41.416] STATUS                | Lock RE-ACQUIRED for Angella
+[00:00:41.662] SMILE           | Smile/laugh detected (mouth height ratio: 8.56)    | conf=0.90 | val=8.5592
+[00:00:41.662] MOVE_LEFT       | Head movement left (12.2px)                        | conf=0.61 | val=12.1668
+
+================================================================================
+Session ended at 2026-02-06 14:58:12.964
+Total actions recorded: 19
+================================================================================

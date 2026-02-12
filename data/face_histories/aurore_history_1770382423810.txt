@@ -1,0 +1,23 @@
+================================================================================
+Face Locking Session History
+================================================================================
+Face Name: AURORE
+Session Start: 2026-02-06 14:53:43.810
+File: aurore_history_1770382423810.txt
+================================================================================
+Format: [HH:MM:SS.mmm] ACTION_TYPE | description | confidence | value
+================================================================================
+
+[00:00:00.001] STATUS                | Target face selected: Aurore
+[00:00:35.427] STATUS                | Lock ACQUIRED for Aurore (confidence=0.750)
+[00:00:35.717] STATUS                | Lock RE-ACQUIRED for Aurore
+[00:00:36.265] STATUS                | Lock RE-ACQUIRED for Aurore
+[00:00:39.079] STATUS                | Lock RE-ACQUIRED for Aurore
+[00:00:39.602] STATUS                | Lock RE-ACQUIRED for Aurore
+[00:00:40.327] SMILE           | Smile/laugh detected (mouth height ratio: 1.19)    | conf=0.90 | val=1.1916
+[00:00:40.699] STATUS                | Lock RE-ACQUIRED for Aurore
+
+================================================================================
+Session ended at 2026-02-06 14:54:44.291
+Total actions recorded: 1
+================================================================================

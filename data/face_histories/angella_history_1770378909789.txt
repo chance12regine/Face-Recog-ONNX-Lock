@@ -1,0 +1,32 @@
+================================================================================
+Face Locking Session History
+================================================================================
+Face Name: ANGELLA
+Session Start: 2026-02-06 13:55:09.789
+File: angella_history_1770378909789.txt
+================================================================================
+Format: [HH:MM:SS.mmm] ACTION_TYPE | description | confidence | value
+================================================================================
+
+[00:00:00.001] STATUS                | Target face selected: angella
+[00:00:28.080] STATUS                | Lock ACQUIRED for angella (confidence=0.688)
+[00:00:28.345] STATUS                | Lock RE-ACQUIRED for angella
+[00:00:28.606] STATUS                | Lock RE-ACQUIRED for angella
+[00:00:28.821] STATUS                | Lock RE-ACQUIRED for angella
+[00:00:29.665] STATUS                | Lock RE-ACQUIRED for angella
+[00:00:30.009] STATUS                | Lock RE-ACQUIRED for angella
+[00:00:30.240] STATUS                | Lock RE-ACQUIRED for angella
+[00:00:30.739] SMILE           | Smile/laugh detected (mouth height ratio: 1.57)    | conf=0.90 | val=1.5695
+[00:00:30.902] SMILE           | Smile/laugh detected (mouth height ratio: 1.85)    | conf=0.90 | val=1.8484
+[00:00:31.073] SMILE           | Smile/laugh detected (mouth height ratio: 1.19)    | conf=0.90 | val=1.1921
+[00:00:31.234] SMILE           | Smile/laugh detected (mouth height ratio: 1.12)    | conf=0.77 | val=1.1154
+[00:00:32.232] STATUS                | Lock RE-ACQUIRED for angella
+[00:00:32.680] STATUS                | Lock RE-ACQUIRED for angella
+[00:00:32.866] STATUS                | Lock RE-ACQUIRED for angella
+[00:00:33.056] STATUS                | Lock RE-ACQUIRED for angella
+[00:00:36.017] STATUS                | Lock RE-ACQUIRED for angella
+
+================================================================================
+Session ended at 2026-02-06 13:55:55.374
+Total actions recorded: 4
+================================================================================
